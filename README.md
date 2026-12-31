@@ -1,12 +1,12 @@
 # GitWrap
 
-GitWrap turns public GitHub activity into an interactive yearly recap. Choose a username and year, explore the slides, and export a card for sharing. Built by [WQZX](https://github.com/wqzx0).
+GitWrap turns public GitHub activity into an interactive yearly recap. Built by [WQZX](https://github.com/wqzx0).
 
 ![GitWrap landing screen with an animated contribution ribbon and username search](docs/preview.png)
 
 ## Example recap
 
-This 2026 summary card was exported from a live public lookup of [@wqzx0](https://github.com/wqzx0). The [screenshot gallery](docs/recap.md) shows the profile, languages, projects, most starred repository and open-source activity.
+The [screenshot gallery](docs/recap.md) shows the profile, languages, projects, most starred repository and open-source activity.
 
 ![GitWrap summary card for wqzx0 showing public pull requests, issues and new repositories in 2026](docs/wqzx0-2026-summary.png)
 
