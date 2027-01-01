@@ -46,19 +46,7 @@ The standalone Node service serves the build and handles OAuth on the same origi
 2. Run `npm run build` and then `node --env-file=.env server/index.mjs`.
 3. Open the configured origin and select **About → Connect GitHub for contribution data**. The app requests public access without additional scopes.
 
-For hosting, set `APP_ORIGIN` to the public HTTPS origin, register the matching callback and reverse-proxy the origin to the local Node server. Use a single process for in-memory sessions. The server uses state and PKCE, HttpOnly cookies and one-hour sessions. See [SECURITY.md](SECURITY.md) for details.
-
-## Tests and deployment
-
-```sh
-npm test
-npm run build
-npm run preview
-```
-
-To test the production bundle in Chromium, run `npx playwright install chromium` and `npm run test:browser` after building. You can also set `GITWRAP_BROWSER` to an installed Chromium-based browser executable.
-
-For GitHub Pages, publish the contents of `dist/` to a Pages branch and select that branch and its root in **Settings → Pages**. Relative assets support repository subpaths. Static hosting provides public mode. OAuth requires the separate service described above.
+See [SECURITY.md](SECURITY.md) for details on OAuth and session security.
 
 ## Privacy and license
 
